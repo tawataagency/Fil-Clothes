@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F4F6"/>
+  <ellipse cx="300" cy="524" rx="145" ry="18" fill="#121215" fill-opacity="0.09"/>
+  <defs>
+    <linearGradient id="pufferGrad" x1="170" y1="90" x2="430" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="50%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+  </defs>
+  <!-- Stand Collar -->
+  <path d="M236 88 H364 L378 134 C340 148 260 148 222 134 Z" fill="#18181B" stroke="#3F3F46" stroke-width="2.5"/>
+  <!-- Vest Main Body with Armholes -->
+  <path d="M222 126 L168 148 C184 196 184 268 164 310 L164 490 C164 498 171 504 179 504 H421 C429 504 436 498 436 490 L436 310 C416 268 416 196 432 148 L378 126 C352 152 248 152 222 126 Z" fill="url(#pufferGrad)" stroke="#141416" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Horizontal Puffer Baffles -->
+  <path d="M174 202 Q300 218 426 202" stroke="#3F3F46" stroke-width="2"/>
+  <path d="M170 278 Q300 294 430 278" stroke="#3F3F46" stroke-width="2"/>
+  <path d="M164 356 Q300 372 436 356" stroke="#3F3F46" stroke-width="2"/>
+  <path d="M164 434 Q300 450 436 434" stroke="#3F3F46" stroke-width="2"/>
+  <!-- Center Zipper -->
+  <rect x="296" y="132" width="8" height="372" fill="#3F3F46"/>
+  <rect x="294" y="146" width="12" height="18" rx="3" fill="#E4E4E7"/>
+  <!-- Side Welted Pockets -->
+  <path d="M196 368 L228 432" stroke="#52525B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M404 368 L372 432" stroke="#52525B" stroke-width="5" stroke-linecap="round"/>
+  <!-- Subtle Crimson Chest Patch -->
+  <rect x="336" y="226" width="38" height="16" rx="4" fill="#BE123C"/>
+  <circle cx="346" cy="234" r="3" fill="#FFFFFF"/>
+</svg>

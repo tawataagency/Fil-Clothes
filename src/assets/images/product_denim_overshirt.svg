@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F4F6"/>
+  <ellipse cx="300" cy="528" rx="160" ry="18" fill="#121215" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="denimBody" x1="170" y1="100" x2="430" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="denimWeave" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8L8 0" stroke="#94A3B8" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <!-- Sleeves -->
+  <path d="M188 124 L108 164 L78 394 L134 404 L170 236 L188 220 Z" fill="#2A3648" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M412 124 L492 164 L522 394 L466 404 L430 236 L412 220 Z" fill="#2A3648" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Main Shirt Body -->
+  <path d="M236 102 L364 102 L416 124 L416 492 C358 504 242 504 184 492 L184 124 Z" fill="url(#denimBody)" stroke="#1E293B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M236 102 L364 102 L416 124 L416 492 C358 504 242 504 184 492 L184 124 Z" fill="url(#denimWeave)"/>
+  <!-- Collar -->
+  <path d="M236 102 L276 154 L300 122 L324 154 L364 102 L338 86 L262 86 Z" fill="#1E293B" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Center Placket & Snap Buttons -->
+  <rect x="290" y="122" width="20" height="374" fill="#293548" stroke="#475569" stroke-width="1.2"/>
+  <circle cx="300" cy="160" r="4.5" fill="#CBD5E1"/>
+  <circle cx="300" cy="224" r="4.5" fill="#CBD5E1"/>
+  <circle cx="300" cy="288" r="4.5" fill="#CBD5E1"/>
+  <circle cx="300" cy="352" r="4.5" fill="#CBD5E1"/>
+  <circle cx="300" cy="416" r="4.5" fill="#CBD5E1"/>
+  <!-- Chest Flap Pockets -->
+  <path d="M208 202 H270 V268 C270 274 265 278 259 278 H219 C213 278 208 274 208 268 Z" fill="#293548" stroke="#64748B" stroke-width="1.8"/>
+  <path d="M208 202 H270 L264 226 H214 Z" fill="#3B495E" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="239" cy="216" r="3" fill="#CBD5E1"/>
+  <path d="M330 202 H392 V268 C392 274 387 278 381 278 H341 C335 278 330 274 330 268 Z" fill="#293548" stroke="#64748B" stroke-width="1.8"/>
+  <path d="M330 202 H392 L386 226 H336 Z" fill="#3B495E" stroke="#64748B" stroke-width="1.5"/>
+  <circle cx="361" cy="216" r="3" fill="#CBD5E1"/>
+  <!-- Topstitching -->
+  <path d="M192 172 H408" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 4"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "فروشگاه فیل",
+  "description": "پیش‌نمایش فروشگاه اینترنتی فروشگاه فیل— فروش انواع پوشاک، با تمرکز بر لباس‌های روزمره",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
